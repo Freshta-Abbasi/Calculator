@@ -52,7 +52,7 @@ buttons.forEach((button) => {
       currentOperand = "";
       operator = value;
       prevDisplay.textContent = `${previousOperand} ${operator}`;
-      display.textContent = "0";
+      
     }
 
     if (value === "=") {
